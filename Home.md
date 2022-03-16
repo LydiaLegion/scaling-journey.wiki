@@ -1,9 +1,11 @@
 Welcome to the scaling-journey!
 
-Locate the eLearning Page in Wordpress
+Discover eLearning's site in Wordpress
 
 Lydia Julian
+
 Webmaster, UA Little Rock
+
 
 Discover how to find your department’s Site, Dashboard, and Pages using Wordpress, a free website and blog builder. The Dashboard is a centralized display of your department’s information.
 
